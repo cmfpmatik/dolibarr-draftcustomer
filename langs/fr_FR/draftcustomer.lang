@@ -1,0 +1,8 @@
+ChangeDraftCustomer=Changer le client facturé
+ConfirmDraftCustomerChange=Je conserve les lignes, les prix, la TVA et les conditions de paiement. La référence client et le compte bancaire du client seront effacés. Je vérifierai les notes et les montants avant validation.
+DraftCustomerChangeDenied=Changement impossible. Vérifiez le client, vos droits et le statut du brouillon. Seules les factures standard sans projet ni facture source sont acceptées.
+DraftCustomerChangeLinked=Ce brouillon comporte des documents, contacts externes, règlements, remises ou objets liés. Vérifiez ces éléments avant de changer de client.
+DraftCustomerChanged=Client modifié. Vérifiez les prix, la TVA, les conditions de paiement et les notes avant validation.
+ModuleDraftCustomerName=Client des factures brouillon
+ModuleDraftCustomerDesc=Changer le tiers facturé sur les brouillons standard sans lien.
+Permission54886301=Changer le client d’une facture brouillon

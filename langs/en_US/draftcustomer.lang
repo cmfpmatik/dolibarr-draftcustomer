@@ -1,0 +1,8 @@
+ChangeDraftCustomer=Change invoice customer
+ConfirmDraftCustomerChange=Keep lines, prices, taxes and payment terms. Clear the customer reference and customer bank account. I will check notes and amounts before validation.
+DraftCustomerChangeDenied=Cannot change customer. Check access, customer and draft status. Only standalone standard drafts without a project are supported.
+DraftCustomerChangeLinked=This draft has files, external contacts, payments, credits or linked records. Check these before changing customer.
+DraftCustomerChanged=Customer changed. Review prices, taxes, payment terms and notes before validation.
+ModuleDraftCustomerName=Draft invoice customer
+ModuleDraftCustomerDesc=Change the customer on standalone draft invoices.
+Permission54886301=Change the customer on a draft invoice
