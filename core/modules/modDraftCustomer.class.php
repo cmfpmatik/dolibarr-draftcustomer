@@ -12,7 +12,7 @@ class modDraftCustomer extends DolibarrModules
 		$this->family = 'financial';
 		$this->name = 'DraftCustomer';
 		$this->description = 'ModuleDraftCustomerDesc';
-		$this->version = '1.0.0';
+		$this->version = '1.0.1';
 		$this->const_name = 'MAIN_MODULE_DRAFTCUSTOMER';
 		$this->picto = 'bill';
 		$this->phpmin = array(7, 2);

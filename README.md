@@ -1,8 +1,14 @@
-# Client des factures brouillon — 1.0.0
+# Client des factures brouillon — 1.0.1
 
 Module externe pour Dolibarr 24.0.5. Aucune modification du cœur ni table supplémentaire.
 
 [Télécharger le ZIP installable depuis les versions GitHub](https://github.com/cmfpmatik/dolibarr-draftcustomer/releases/latest) · [Licence GPL-3.0-or-later](LICENSE)
+
+[Voir la démo de 16 secondes (MP4)](https://github.com/cmfpmatik/dolibarr-draftcustomer/releases/download/v1.0.1/DraftCustomer-demo.mp4) · Interface reconstituée à partir d’un changement de client effectué sur Dolibarr 24.0.5.
+
+## Correctif 1.0.1
+
+Le lien « Changer le client facturé » fournit désormais le jeton CSRF de Dolibarr. Cela évite une erreur 403 lors de l’ouverture du formulaire avec le contrôle strict des requêtes GET. Aucun changement de permission ni de schéma de base de données.
 
 ## Installation
 1. Dans Accueil > Configuration > Modules/Applications > Déployer/Installer un module externe, déposer le ZIP. Autre possibilité, extraire le répertoire draftcustomer dans htdocs/custom.

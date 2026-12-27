@@ -21,7 +21,7 @@ class ActionsDraftCustomer
 		$this->resprints = '';
 		if ($this->allowed($object, $user) && $action !== 'editdraftcustomer') {
 			$langs->load('draftcustomer@draftcustomer');
-			$url = DOL_URL_ROOT.'/compta/facture/card.php?facid='.((int) $object->id).'&amp;action=editdraftcustomer';
+			$url = DOL_URL_ROOT.'/compta/facture/card.php?facid='.((int) $object->id).'&amp;action=editdraftcustomer&amp;token='.newToken();
 			$this->resprints = '<div class="refidno"><a class="editfielda" href="'.$url.'">'.img_edit($langs->trans('ChangeDraftCustomer')).' '.$langs->trans('ChangeDraftCustomer').'</a></div>';
 		}
 		return 0;
