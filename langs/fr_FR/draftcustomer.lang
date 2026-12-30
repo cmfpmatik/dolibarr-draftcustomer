@@ -6,3 +6,4 @@ DraftCustomerChanged=Client modifié. Vérifiez les prix, la TVA, les conditions
 ModuleDraftCustomerName=Client des factures brouillon
 ModuleDraftCustomerDesc=Changer le tiers facturé sur les brouillons standard sans lien.
 Permission54886301=Changer le client d’une facture brouillon
+DraftCustomerPdfNotRebuilt=Le PDF provisoire n’a pas pu être recréé pour le nouveau client. Générez-le de nouveau depuis la facture.
