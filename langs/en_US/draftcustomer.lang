@@ -5,5 +5,5 @@ DraftCustomerChangeLinked=This draft has files, external contacts, payments, cre
 DraftCustomerChanged=Customer changed. Review prices, taxes, payment terms and notes before validation.
 ModuleDraftCustomerName=Draft invoice customer
 ModuleDraftCustomerDesc=Change the customer on standalone draft invoices.
-Permission54886301=Change the customer on a draft invoice
+Permission11801001=Change the customer on a draft invoice
 DraftCustomerPdfNotRebuilt=The provisional PDF could not be rebuilt for the new customer. Generate it again from the invoice.

@@ -1,10 +1,14 @@
-# Client des factures brouillon — 1.0.2
+# Client des factures brouillon — 1.0.3
 
 Module externe pour Dolibarr 24.0.5. Aucune modification du cœur ni table supplémentaire.
 
 [Télécharger le ZIP installable depuis les versions GitHub](https://github.com/cmfpmatik/dolibarr-draftcustomer/releases/latest) · [Licence GPL-3.0-or-later](LICENSE)
 
 [Voir la démo de 16 secondes (MP4)](https://github.com/cmfpmatik/dolibarr-draftcustomer/releases/download/v1.0.1/DraftCustomer-demo.mp4) · Interface reconstituée à partir d’un changement de client effectué sur Dolibarr 24.0.5.
+
+## Version 1.0.3
+
+Le module utilise désormais un identifiant officiel (118010). Aucun changement de fonction. Mise à niveau depuis une version 1.0.0 à 1.0.2 : désactiver le module, remplacer les fichiers, réactiver, puis accorder de nouveau la permission aux utilisateurs et aux groupes.
 
 ## Correctif 1.0.2
 
@@ -26,4 +30,4 @@ Dans le bandeau d’une facture client standard en brouillon, cliquer sur Change
 Les comptes externes ne peuvent pas utiliser la fonction. Les brouillons liés à un projet, une facture source, un modèle récurrent, un paiement, une remise exceptionnelle, un contact externe, des documents autres que le PDF provisoire ou des objets liés sont bloqués. En cas de blocage, envisager de cloner vers le bon client. Le module ne supprime aucun autre fichier que ce PDF provisoire et ses aperçus.
 
 Désactiver le module pour retirer la fonction. Les changements de client déjà enregistrés restent en base.
-Identifiant local du module 548863. Permission 54886301. Vérifier la disponibilité de ces identifiants avant un déploiement sur une autre instance.
+Identifiant du module 118010, permission 11801001, dans la plage réservée à Oarces Web (118000 - 118999) sur le wiki Dolibarr.

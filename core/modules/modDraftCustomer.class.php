@@ -7,12 +7,12 @@ class modDraftCustomer extends DolibarrModules
 	public function __construct($db)
 	{
 		$this->db = $db;
-		$this->numero = 548863;
+		$this->numero = 118010;
 		$this->rights_class = 'draftcustomer';
 		$this->family = 'financial';
 		$this->name = 'DraftCustomer';
 		$this->description = 'ModuleDraftCustomerDesc';
-		$this->version = '1.0.2';
+		$this->version = '1.0.3';
 		$this->const_name = 'MAIN_MODULE_DRAFTCUSTOMER';
 		$this->picto = 'bill';
 		$this->phpmin = array(7, 2);
@@ -21,7 +21,7 @@ class modDraftCustomer extends DolibarrModules
 		$this->langfiles = array('draftcustomer@draftcustomer');
 		$this->module_parts = array('hooks' => array('invoicecard'));
 		$this->rights = array();
-		$this->rights[0][0] = 54886301;
+		$this->rights[0][0] = 11801001;
 		$this->rights[0][1] = 'Change the customer on a draft invoice';
 		$this->rights[0][3] = 0;
 		$this->rights[0][4] = 'invoice';
